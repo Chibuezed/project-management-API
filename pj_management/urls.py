@@ -39,7 +39,7 @@ urlpatterns = [
     path('api/auth/refresh/', TokenRefreshView.as_view()),
     path("api/", include("workspace.urls")),
      # Swagger URLs
-    re_path(r'^swagger(?P<format>\.json|\.yaml)$',
+    re_path(r'^pj-management(?P<format>\.json|\.yaml)$',
             schema_view.without_ui(cache_timeout=0), name='schema-json'),
     path('pj-management/', schema_view.with_ui('swagger', cache_timeout=0),
          name='schema-swagger-ui'),

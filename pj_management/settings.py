@@ -138,7 +138,7 @@ SWAGGER_SETTINGS = {
             'type': 'apiKey',
             'name': 'Authorization',
             'in': 'header',
-            'description': "JWT Authorization header using the Bearer scheme. Example: 'Bearer {token}'"
+            'description': "JWT Authorization header using the Bearer scheme."
         }
     }
 }
